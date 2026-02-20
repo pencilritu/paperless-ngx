@@ -12,9 +12,9 @@
   "private": true,
   "dependencies": {
     "@angular/cdk": "^20.1.4",
-    "@angular/common": "~20.1.4",
-    "@angular/compiler": "~20.1.4",
-    "@angular/core": "~20.1.4",
+    "@angular/common": "~20.3.14",
+    "@angular/compiler": "~20.3.16",
+    "@angular/core": "~21.1.5",
     "@angular/forms": "~20.1.4",
     "@angular/localize": "~20.1.4",
     "@angular/platform-browser": "~20.1.4",
@@ -68,7 +68,7 @@
     "prettier-plugin-organize-imports": "^4.2.0",
     "ts-node": "~10.9.1",
     "typescript": "^5.8.3",
-    "webpack": "^5.101.0"
+    "webpack": "^5.104.1"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
